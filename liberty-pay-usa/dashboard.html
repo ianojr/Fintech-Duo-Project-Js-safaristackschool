@@ -1,32 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LibertyPay | Dashboard</title>
-    <!-- STUDENT: Add Bootstrap 5 CSS CDN here -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="css/liberty-theme.css">
 </head>
+
 <body>
-    <!-- STUDENT: Create a navbar with class "navbar navbar-dark bg-primary" -->
-    <!-- STUDENT: Navbar brand text: "LibertyPay Dashboard" -->
+    <nav class="navbar navbar-dark bg-primary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">LibertyPay Dashboard</a>
+        </div>
+    </nav>
 
     <div class="container mt-5">
         <div class="row">
             <div class="col-md-6 offset-md-3">
-                <!-- STUDENT: Create a card with class "card shadow" -->
-                <!-- STUDENT: Card header should have class "card-header bg-primary text-white" and text "Account Setup" -->
-                <!-- STUDENT: Card body should have class "card-body" -->
-                
-                <!-- STUDENT: Inside card-body, add a script tag pointing to js/liberty-core.js -->
+                <div class="card shadow">
+                    <div class="card-header bg-primary text-white">
+                        Account Setup
+                    </div>
+
+                    <div class="card-body">
+                        <script src="js/liberty-core.js"></script>
+                    </div>
+                </div>
                 <script src="js/liberty-core.js"></script>
-                
-                <!-- STUDENT: After the script tag, add an empty div with id="outputArea" -->
+
+
+                <script src="js/liberty-core.js"></script>
+
                 <div id="outputArea"></div>
             </div>
+            <div id="outputArea"></div>
         </div>
     </div>
+    </div>
 
-    <!-- STUDENT: Add Bootstrap 5 JS Bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
 </body>
+
 </html>

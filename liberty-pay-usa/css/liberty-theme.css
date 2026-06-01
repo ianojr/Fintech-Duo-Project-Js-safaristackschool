@@ -1,22 +1,13 @@
-/* ============================================
-   LIBERTYPAY USA - CUSTOM STYLES
-   ============================================
-   STUDENT: Do NOT change the file name.
-   STUDENT: Use ONLY these hex codes:
-   - Navy: #003366
-   - Light Gray: #f8f9fa
-   - Gold: #FFD700
-   ============================================ */
-
-/* STUDENT: Create a body selector */
-/* STUDENT: Set background-color to #f8f9fa */
-/* STUDENT: Set font-family to 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif */
-
-/* STUDENT: Create a .navbar selector */
-/* STUDENT: Set background-color to #003366 !important */
-/* STUDENT: Set border-bottom to 3px solid #FFD700 */
-
-/* STUDENT: Create a .card selector */
-/* STUDENT: Set border to none */
-/* STUDENT: Set border-top to 4px solid #FFD700 */
-/* STUDENT: Set margin-top to 20px */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.navbar {
+    background-color: #003366 !important;
+    border-bottom: 3px solid #FFD700;
+}
+.card {
+    border: none;
+    border-top: 4px solid #FFD700;
+    margin-top: 20px;
+}
